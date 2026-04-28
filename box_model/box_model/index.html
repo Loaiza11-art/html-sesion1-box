@@ -5,14 +5,31 @@
         <meta name="viewpoirt" content="widthdevice-width, initial-scale=1">
         
         <style>
+
+            *{
+                margin:0px;
+                padding: 0px;
+            }
             .padre{
                 width: 500px;
-                height: 400px;
+                height: auto;
                 background-color: blueviolet;
                 display: block;
+                margin: 50px auto 40px auto;
+                padding-top: 20px;
 
             }
             .hijo{
+                margin-top: 0px;
+                margin-left: 40px; 
+                margin-bottom: 30px;
+                margin-right: 50px;
+
+                margin: 50px auto 40px auto;
+
+
+                border-radius: 50%;
+
                 width: 200px;
                 height: 200px;
                 background-color: darkgreen;
@@ -35,13 +52,24 @@
                 border-bottom-color: rgb(255, 255, 255);
                 border-bottom-width: 1px;
             }
+
+            .hijo2  {
+                margin-top: 100px;
+            }
+
+
+        
         </style>
     </head>
     <body>
-        <div class="padre">
+        <div class="padre"> 
             <br>
-            <div class="hijo"> Hijo</div>
-            
+            <div class="hijo">
+                 Hijo
+                </div>
+            <div class="hijo hijo2">
+                 Hijo 2
+                </div>
         </div>
     </body>
 </html>
